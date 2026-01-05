@@ -522,7 +522,6 @@ Only Python test files are included."
   :keymap (let ((map (make-sparse-keymap)))
             (define-key map (kbd "C-c C-t") python-tdd-mode-command-map)
             map)
-  :global t
   (if python-tdd-mode
       (progn
         (python-tdd-mode-log "Python TDD Mode activated")
